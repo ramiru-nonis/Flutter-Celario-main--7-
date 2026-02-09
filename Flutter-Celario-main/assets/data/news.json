@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "New Smartphone Released",
+    "summary": "The latest smartphone model X has been released with groundbreaking features.",
+    "content": "The Smartphone X features a 108MP camera, 5000mAh battery, and the latest Snapdragon processor. It comes in three colors: Midnight Black, Ocean Blue, and Sunset Gold. Early reviews suggest it has the best low-light photography capabilities in its class.",
+    "date": "2023-10-25"
+  },
+  {
+    "id": 2,
+    "title": "Laptop Sales Surge",
+    "summary": "Laptop sales have seen a significant increase this quarter due to remote work trends.",
+    "content": "With more companies adopting hybrid work models, the demand for high-performance laptops has skyrocketed. Manufacturers are responding with lighter, more powerful devices focused on battery life and connectivity.",
+    "date": "2023-10-20"
+  },
+  {
+    "id": 3,
+    "title": "Future of Smartwatches",
+    "summary": "Smartwatches are becoming more than just fitness trackers.",
+    "content": "New health monitoring features such as blood pressure monitoring and sleep apnea detection are making smartwatches essential health devices. The market is expected to grow by 15% next year.",
+    "date": "2023-10-15"
+  },
+  {
+    "id": 4,
+    "title": "Headphones Technology",
+    "summary": "Noise cancellation technology reaches new heights.",
+    "content": "The latest generation of noise-canceling headphones can block out up to 99% of ambient noise, using AI adaptability to adjust to your environment in real-time.",
+    "date": "2023-10-10"
+  },
+  {
+    "id": 5,
+    "title": "Tablet vs Laptop",
+    "summary": "Are tablets finally replacing laptops for professionals?",
+    "content": "With powerful chips like the M2 and improved keyboard accessories, tablets are becoming viable laptop replacements for many creative and administrative professionals.",
+    "date": "2023-10-05"
+  }
+]
